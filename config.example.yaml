@@ -1,0 +1,26 @@
+
+event_name: "StudioEvent"
+output_dir: "output_videos"
+rename_template: "{event}_{date}_{basename}.mp4"
+
+watch_dir: "input_videos"
+recursive: true
+include_extensions: [".mov", ".mxf", ".avi", ".mp4", ".m4v", ".mkv", ".wmv", ".mts"]
+
+ffmpeg_path: "ffmpeg"
+video_codec: "libx264"
+preset: "fast"
+crf: 23
+audio_codec: "aac"
+audio_bitrate: "192k"
+copy_audio_when_possible: false
+
+stabilization_seconds: 4
+stabilization_poll_interval: 1
+max_retries: 2
+retry_backoff_seconds: 5
+
+workers: 2
+
+log_dir: "logs"
+log_level: "INFO"
